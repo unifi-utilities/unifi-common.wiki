@@ -1,9 +1,14 @@
 Welcome to the udm-utilities wiki!
 
-# Firmware Upgrades
-Some UDMs may still be on older firmware versions even though automatic updates is enabled. For those, a manual upgrade is easy to do. 
+Please see the sidebar for a table of contents
 
-As of July 7, 2020, the latest stable release of UDM firmware is [1.7.2](https://community.ui.com/releases/UniFi-Dream-Machine-Firmware-1-7-2/0fc1565d-50e0-4474-a5f3-1017a6728f4d). This link contains instructions and a hash of the file, but if you want to get straight to it, simply follow these steps: 
+# Contributing
+* Please feel free to edit this wiki with any knowledge relevant to the UDM / UDM-Pro.  It is open to the public to edit.
+* All PR's are welcome to the main repo!
+* Looking for other maintainers to review PRs (contact Boostchicken on slack)
 
-1. SSH to your UDM, eg: `ssh root@192.168.1.1` (using the IP address of your UDM/UDMP)
-2. Run `ubnt-upgrade https://fw-download.ubnt.com/data/udm/2112-udmpro-1.7.3-rc.1-8785636f525b49d4b502e851bda750a4.bin`
+# Contact
+[![Slack](https://img.shields.io/badge/slack-boostchicken-blue.svg?logo=slack "Boostchicken Slack")](https://join.slack.com/t/boostchicken/shared_invite/zt-fcjszaw4-2ZuNFxIQnrpjxixnm17LXQ)
+[![Reddit User Karma](https://img.shields.io/reddit/user-karma/combined/boostchicken?style=social)](https://www.reddit.com/user/boostchicken)
+[![Twitter Follow](https://img.shields.io/twitter/follow/boostchicken?style=social)](https://www.twitter.com/boostchicken)
+
