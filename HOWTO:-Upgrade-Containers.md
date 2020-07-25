@@ -12,6 +12,6 @@ Here's how to properly upgrade a container the Docker way. (Also the podman way.
 
 3) Start it back up
 
-`podman run -d ...` _(Your full run line for that specific application.)_
+`podman run -d ...` _(The full run line for that specific container from when you initially set it up.)_
 
 4) Done!
