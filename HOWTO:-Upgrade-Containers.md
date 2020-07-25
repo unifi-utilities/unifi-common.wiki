@@ -10,6 +10,7 @@ podman stop containername
 podman rm containername
 
 3) Start it back up
+
 podman run -d ... _(Your full run line for that specific application.)_
 
 4) Done!
