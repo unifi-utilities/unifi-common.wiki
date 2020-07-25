@@ -6,9 +6,9 @@ Here's how to properly upgrade a container the Docker way. (Also the podman way.
 
 2) Stop old container and remove it
 
-`podman stop _containername_`
+`podman stop containername`
 
-`podman rm _containername_`
+`podman rm containername`
 
 3) Start it back up
 
