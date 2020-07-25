@@ -4,7 +4,9 @@ Here's how to properly upgrade a container the Docker way. (Also the podman way.
 podman pull docker.io/path/to/application
 
 2) Stop old container and remove it
+
 podman stop containername
+
 podman rm containername
 
 3) Start it back up
