@@ -1,4 +1,4 @@
-Here's how to properly upgrade a container the Docker way. (Also the podman way.)
+How to properly upgrade a container the Docker way. (Also the podman way.)
 
 1) Update container
 
