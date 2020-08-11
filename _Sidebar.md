@@ -1,5 +1,5 @@
 ### udm-utilities
-* [Home](https://github.com/boostchicken/udm-utilities/wiki/_)
+* [Home](https://github.com/boostchicken/udm-utilities/wiki)
 * [Firmware Upgrades](https://github.com/boostchicken/udm-utilities/wiki/Firmware-Upgrades)
 
 ### How-Tos
