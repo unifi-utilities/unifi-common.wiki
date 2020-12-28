@@ -1,4 +1,3 @@
-# Firmware Upgrades
 Some UDMs may still be on an older firmware version even though automatic updates is enabled. A manual firmware upgrade is the recommended approach, and is easy to do. 
 
 As of December 28, 2020, the latest official release of UDM firmware is [1.8.4](https://community.ui.com/releases/UniFi-Dream-Machine-Firmware-1-8-4/2c7df479-864c-4c9d-8b7d-88830463bf67). The link contains instructions and a hash of the file, but if you want to get straight to it, simply follow these steps: 
