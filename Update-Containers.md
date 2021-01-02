@@ -38,13 +38,13 @@ SSH into your UDM-Pro. Below is an example using the above method. Ignore the er
 ### 2. Stop the current container.
 
 `podman stop pihole`
-* _ 6bfb8653de17f7d406967ee98a67569d589d7a9e3b949d98003735ddbb0fa892_
+* _6bfb8653de17f7d406967ee98a67569d589d7a9e3b949d98003735ddbb0fa892_
 
 ### 3. Remove the current container
 `podman rm pihole`
 
-_* ERRO[0000] Error removing timer for container 6bfb8653de17f7d406967ee98a67569d589d7a9e3b949d98003735ddbb0fa892 healthcheck: unable to get systemd   connection to remove healthchecks: dial unix /run/systemd/private: connect: no such file or directory_
-_* 6bfb8653de17f7d406967ee98a67569d589d7a9e3b949d98003735ddbb0fa892_
+* _ERRO[0000] Error removing timer for container 6bfb8653de17f7d406967ee98a67569d589d7a9e3b949d98003735ddbb0fa892 healthcheck: unable to get systemd   connection to remove healthchecks: dial unix /run/systemd/private: connect: no such file or directory_
+* _6bfb8653de17f7d406967ee98a67569d589d7a9e3b949d98003735ddbb0fa892_
 _**(ignore the above error)**_
 
 ### 4. Create and run the Pi-hole docker container. The following command sets the upstream DNS servers to 1.1.1.1 and 8.8.8.8. (Change the time zone to suit your needs.
