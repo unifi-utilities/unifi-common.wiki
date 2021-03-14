@@ -9,6 +9,19 @@ This will overcome a bunch of issues, like unRAID not having some of the command
 
 
 ***
-Possible OFIs
-- [ ] Make use of the solution proposed for [issue #83](https://github.com/boostchicken/udm-utilities/issues/83) ("ssh keys?") to avoid having to maintain keys and passwords within this script.
-- [ ] Add instructions for how to set a script to run daily.
+Specific case use for Unraid 6.9+
+
+Note: Must be for Unraid 6.9+ as this update set up simlink between /root/.ssh and config/ssh/root on USB flash drive.  Read more [here](https://wiki.unraid.net/Unraid_OS_6.9.0#SSH_Improvements)
+
+1. Download User Scripts Plugin from Community Applications
+2. Create new script from [here](https://pastebin.com/pDdaEiZR) and edit values in "User adjustable variables" as needed.
+3. SSH into Unraid (can do so from Terminal option in main Dashboard).
+4. Run "ssh-keygen" and hit enter to all default options
+5. SSH into UDM Pro once from Unraid terminal - type "ssh root@UDMIP" with UDMIP being the IP of your UDM.
+6. Copy [15-add-root-ssh-key.sh](https://github.com/boostchicken/udm-utilities/blob/master/on-boot-script/examples/udm-files/on_boot.d/15-add-root-ssh-key.sh) to /mnt/data/on_boot.d on UDM and make executable by running "chmod +x /mnt/data/on_boot.d/15-add-root-ssh-key.sh"
+7. Open public key located at /root/.ssh/id_rsa.pub on Unraid server and copy entire text from file.  Paste as MY_SSH_KEY in 15-add-root-ssh-key.sh on UDM.
+8. Run "/mnt/data/on_boot.d/15-add-root-ssh-key.sh" or restart UDM.
+9. Run script on Unraid created in step 2.
+10. Set up daily running of Unraid script (or your preference) in User Scripts plugin.
+
+This eliminates need for storing password on Unraid for UDM and should last between reboots on both UDM and Unraid side.
