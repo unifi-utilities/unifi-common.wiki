@@ -38,5 +38,5 @@ The removal of all UDM Utilities effects is basically the reverse of installing 
 2. Enter the UnifiOS shell by running `unifi-os shell`.
 3. Uninstall the package: `dpkg -p udm-boot`.
 4. Exit the UniFiOS shell: `exit`. 
-5. Remove the `/mnt/data/onboot.d` folder and any scripts remaining in it.
+5. Remove the `/mnt/data/on_boot.d` folder and any scripts remaining in it.
 6. Optionally, remove the CNI plugin and its related settings.
