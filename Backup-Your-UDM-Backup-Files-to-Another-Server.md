@@ -18,9 +18,9 @@ Note: Must be for Unraid 6.9+ as this update set up simlink between /root/.ssh a
 3. SSH into Unraid (can do so from Terminal option in main Dashboard).
 4. Run "ssh-keygen" and hit enter to all default options
 5. SSH into UDM Pro once from Unraid terminal - type "ssh root@UDMIP" with UDMIP being the IP of your UDM.
-6. Copy [15-add-root-ssh-key.sh](https://github.com/boostchicken/udm-utilities/blob/master/on-boot-script/examples/udm-files/on_boot.d/15-add-root-ssh-keys.sh) to /mnt/data/on_boot.d on UDM and make executable by running "chmod +x /mnt/data/on_boot.d/15-add-root-ssh-key.sh"
-7. Open public key located at /root/.ssh/id_rsa.pub on Unraid server and copy entire text from file.  Paste as MY_SSH_KEY in 15-add-root-ssh-key.sh on UDM.
-8. Run "/mnt/data/on_boot.d/15-add-root-ssh-key.sh" or restart UDM.
+6. Copy [15-add-root-ssh-keys.sh](https://github.com/boostchicken/udm-utilities/blob/master/on-boot-script/examples/udm-files/on_boot.d/15-add-root-ssh-keys.sh) to /mnt/data/on_boot.d on UDM and make executable by running "chmod +x /mnt/data/on_boot.d/15-add-root-ssh-keys.sh"
+7. Open public key located at /root/.ssh/id_rsa.pub on Unraid server and copy entire text from file.  Paste as MY_SSH_KEY in 15-add-root-ssh-keys.sh on UDM.
+8. Run "/mnt/data/on_boot.d/15-add-root-ssh-keys.sh" or restart UDM.
 9. Run script on Unraid created in step 2.
 10. Set up daily running of Unraid script (or your preference) in User Scripts plugin.
 
