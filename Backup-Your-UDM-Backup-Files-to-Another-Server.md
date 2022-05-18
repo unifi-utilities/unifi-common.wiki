@@ -9,9 +9,9 @@ This will overcome a bunch of issues, like unRAID not having some of the command
 
 
 ***
-Specific case use for Unraid 6.9+
+Specific case use for Unraid 6.9+ and 6.10 update
 
-Note: Must be for Unraid 6.9+ as this update set up simlink between /root/.ssh and config/ssh/root on USB flash drive.  Read more [here](https://wiki.unraid.net/Unraid_OS_6.9.0#SSH_Improvements)
+Note: Must be for Unraid 6.9+ as this update set up simlink between /root/.ssh and config/ssh/root on USB flash drive.  Also, the newest script linked below "fixes" the RSA issue with 6.10 and above. Unraid 6.9 uses openssh version 8.4p1 while Unraid 6.10 uses openssh version 8.8p1, which does not allow RSA by default. https://www.openssh.com/txt/release-8.7
 
 1. Download User Scripts Plugin from Community Applications
 2. Create new script from [here](https://pastebin.com/pDdaEiZR) and edit values in "User adjustable variables" as needed.
